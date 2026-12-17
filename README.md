@@ -1,17 +1,15 @@
-# GPT-From-Scratch: Building My Own GPT-Like Model
+# GPT From Scratch
 
-## 🚀 Project Overview
+A small GPT I wrote by hand in PyTorch and trained on the first six chapters of *Winnie-the-Pooh*. It reads and writes one character at a time and generates new text in the book's style.
 
-**GPT-From-Scratch** is my custom implementation of a Decoder-Only Transformer (GPT) architecture, trained end-to-end on a classic childhood story: *Winnie-the-Pooh* 🧸🍯. Built entirely from scratch using PyTorch, my project walks through the full lifecycle of modern generative language models: from building attention mechanisms manually to generating character-level text.
+[Try it in Google Colab](https://colab.research.google.com/drive/1pHiw6OKHFPuaUIHw2aJkLGNz1k-cHXLt?usp=sharing): give it a prompt and see what it writes.
 
-**What I Offer?**
-- ✍️ Custom-built transformer architecture and **self-attention** mechanisms (no shortcuts or pretrained libraries)
-- ⚙️ Clean separation of logic via a modular `Trainer` class and reusable generation pipeline
-- 🧠 Tokenized at the **character-level**, enabling creative and flexible text generation
+## Overview
 
-> 🔗 **[Try it out in Google Colab](https://colab.research.google.com/drive/1pHiw6OKHFPuaUIHw2aJkLGNz1k-cHXLt?usp=sharing)** - generate novel text with your own prompts and settings.
-
-Whether you're technical, non-technical, or just someone nostalgic about storybooks, this repo aims to teach, inspire, and demonstrate the power of transformer models in an intuitive and accessible way.
+I built each part of the model myself to understand how a GPT actually works:
+- Multi-head self-attention, feedforward layers, residual connections and layer norm, written by hand
+- A reusable `GPTTrainer` class with checkpointing and an optional validation split
+- Character-level tokenization, so there's no tokenizer library involved
 
 ## ✨ Motivation
 
