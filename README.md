@@ -19,7 +19,7 @@ This project began as a challenge to build my own GPT (Generative Pretrained Tra
 
 Beyond technical curiosity, this was also about **having fun** with machine learning. By training on the first 6 chapters of *Winnie-the-Pooh*, my model captures the whimsical, rhythmic tone of A. A. Milne’s writing.
 
-> 🧸 Building something personal made the entire learning process more joyful and reinforced that machine learning can be both rigorous *and* fun.
+> Building something personal made the entire learning process more joyful and reinforced that machine learning can be both rigorous *and* fun.
 
 ## Features
 
@@ -97,8 +97,8 @@ This project was trained entirely on my **CPU**, using only the first **6 chapte
 
 > Note: My model was trained using all available data (no validation split), and checkpoints were saved periodically to allow recovery in case of interruption.
 
-📊 You can view the final **loss curve** and **training summary** here:  
-👉 [`training_outputs/`](https://github.com/Akhan521/GPT-From-Scratch/tree/main/training_outputs)
+You can view the final **loss curve** and **training summary** here:  
+[`training_outputs/`](https://github.com/Akhan521/GPT-From-Scratch/tree/main/training_outputs)
 
 ### Results & Sample Outputs
 
@@ -107,14 +107,14 @@ After training for 60 epochs on just the **first six chapters of _Winnie-the-Poo
 Here are a few **sample generations** from my trained model:
 
 <pre>
-🐻 Prompt: "Here is Edward Bear, coming"
-📝 Output: "Here is Edward Bear, coming downstairs now, bump, bump, on the back of his head, behind Christopher Robin. It is, as far as he..."
+Prompt: "Here is Edward Bear, coming"
+Output: "Here is Edward Bear, coming downstairs now, bump, bump, on the back of his head, behind Christopher Robin. It is, as far as he..."
 
-🐻 Prompt: "Pooh said"
-📝 Output: "Pooh said, "Yes, but it isn't quite a full jar," and he threw it down to Piglet, and Piglet said, "No, it isn't..."
+Prompt: "Pooh said"
+Output: "Pooh said, "Yes, but it isn't quite a full jar," and he threw it down to Piglet, and Piglet said, "No, it isn't..."
 
-🐻 Prompt: "Christopher Robin"
-📝 Output: "Christopher Robin and Pooh went home to breakfast together. "Oh, Bear!" said Christopher Robin. "How I do love you!"
+Prompt: "Christopher Robin"
+Output: "Christopher Robin and Pooh went home to breakfast together. "Oh, Bear!" said Christopher Robin. "How I do love you!"
 </pre>
 
 These examples demonstrate:
@@ -185,7 +185,7 @@ This project was developed using **Python 3.12** and the following core librarie
 - numpy
 - and others (see `requirements.txt`)
 
-> ✅ Although GPU support is available, no GPU is required.
+> Although GPU support is available, no GPU is required.
 
 ### Installation
 
@@ -197,7 +197,7 @@ cd GPT-From-Scratch
 pip install -r requirements.txt
 ```
 
-> 📁 Make sure your folder structure looks like this:
+> Make sure your folder structure looks like this:
 > - `data/`: contains the training text.
 > - `model/`: GPT model implementation.
 > - `training/`: dataset, trainer, config.
@@ -244,13 +244,13 @@ This project is just the beginning. Some next steps I'd love to explore:
 If you've made it this far into my `README`, thank you for reading and giving me your time!  
 I'm always open to feedback, collaboration, and discussion.
 
-🔗 Connect with me:
+Connect with me:
 [GitHub](https://github.com/Akhan521) + [LinkedIn](https://www.linkedin.com/in/aamir-khan-aak521/)
 
-✨ View my portfolio:
+View my portfolio:
 [Portfolio](https://aamir-khans-portfolio.vercel.app/)
 
-⭐ If you liked this project, consider starring the repo!
+If you liked this project, consider starring the repo!
 
 
 
