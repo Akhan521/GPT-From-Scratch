@@ -19,7 +19,7 @@ This project began as a challenge to build my own GPT (Generative Pretrained Tra
 
 Beyond technical curiosity, this was also about **having fun** with machine learning. By training on the first 6 chapters of *Winnie-the-Pooh*, my model captures the whimsical, rhythmic tone of A. A. Milne’s writing.
 
-> Building something personal made the entire learning process more joyful and reinforced that machine learning can be both rigorous *and* fun.
+> Picking a story I grew up with made the whole project more fun to work on.
 
 ## Features
 
@@ -93,7 +93,7 @@ This GPT-like model was designed to be lightweight enough to train on my **lapto
 
 ### Training Details
 
-This project was trained entirely on my **CPU**, using only the first **6 chapters of _Winnie-the-Pooh_**. The aim was not only to build a working GPT model from scratch but to **generate rich, stylistically consistent text** from a story that’s warm, whimsical, and character-driven.
+This project was trained entirely on my **CPU**, using only the first **6 chapters of _Winnie-the-Pooh_**. My goal was a GPT that **writes text that sounds like the book**, which is warm, whimsical and full of dialogue.
 
 > Note: My model was trained using all available data (no validation split), and checkpoints were saved periodically to allow recovery in case of interruption.
 
@@ -119,7 +119,7 @@ Output: "Christopher Robin and Pooh went home to breakfast together. "Oh, Bear!"
 
 These examples demonstrate:
 
-- My model is able to capture the **tone, rhythm, and whimsical charm** of the original story.
+- My model picks up the **tone and rhythm** of the original story.
 - It handles **character dialogue** and **scene-setting** with surprising ability for such a small model.
 - Even **custom prompts** result in creative continuations that feel true to the world of the story.
 
@@ -220,7 +220,7 @@ This will load the trained model from `weights/final_model.pt` and generate text
 
 ## Reflections & Future Work
 
-Building this GPT model from scratch was both a technical deep dive and a nostalgic journey. It pushed me to internalize the inner workings of self-attention, transformer blocks, and the training loop, not just at a conceptual level, but at the implementation level.
+Building this GPT from scratch meant writing self-attention, the transformer blocks and the training loop myself, which taught me how they actually work.
 
 ### What I Learned
 
