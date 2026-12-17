@@ -11,7 +11,7 @@ I built each part of the model myself to understand how a GPT actually works:
 - A reusable `GPTTrainer` class with checkpointing and an optional validation split
 - Character-level tokenization, so there's no tokenizer library involved
 
-## ✨ Motivation
+## Motivation
 
 As a kid, *Winnie-the-Pooh* wasn't just a story to me, it was my childhood and a world of stories. Recreating that world using artificial intelligence felt like the perfect blend of nostalgia and innovation.
 
@@ -21,11 +21,11 @@ Beyond technical curiosity, this was also about **having fun** with machine lear
 
 > 🧸 Building something personal made the entire learning process more joyful and reinforced that machine learning can be both rigorous *and* fun.
 
-## 🛠 Features
+## Features
 
 This project was built completely from scratch using **PyTorch**. It is a minimal, educational implementation of a GPT-like model. Below are some of the key features and components:
 
-### ✅ Core Functionality
+### Core Functionality
 
 - **Character-level Tokenization**  
   Each character is treated as a token, allowing for greater flexibility and creativity in generation.
@@ -49,30 +49,30 @@ This project was built completely from scratch using **PyTorch**. It is a minima
   - Configurable temperature for sampling randomness
   - Autoregressive one-token-at-a-time prediction
 
-### 📦 Configurable Training
+### Configurable Training
 
 - Fully customizable via a `TrainingConfig` class:
   - Batch size, learning rate, context length, model dimensions
   - CPU/GPU support
   - Save paths for checkpoints, vocab, and final model
 
-### 📈 Visualization
+### Visualization
 
 - Automatic loss tracking and plot generation after training
 - Clean training summaries saved to files
 
-### 🌐 Colab-Ready Deployment
+### Colab-Ready Deployment
 
 - Interactive Colab notebook included
 - Users can load the trained model and generate new text live with adjustable settings
 
 This makes the project both a **learning tool** and a **demo platform**. 
 
-## 🧠 Model Architecture
+## Model Architecture
 
 This GPT-like model was designed to be lightweight enough to train on my **laptop CPU**, while still demonstrating the core principles of transformer-based language models.
 
-### 🧩 Key Design Choices
+### Key Design Choices
 
 | Component           | Description                                      |
 |--------------------|--------------------------------------------------|
@@ -84,14 +84,14 @@ This GPT-like model was designed to be lightweight enough to train on my **lapto
 | **Training Epochs**| 60                                               |
 | **Device**         | CPU (no GPU used)                                |
 
-### 🔧 Modules Built From Scratch
+### Modules Built From Scratch
 
 - **Multi-Head Self-Attention:** Includes custom masking and projection
 - **Feedforward Block:** Feedforward Neural Network + ReLU activation 
 - **Residual Connections + LayerNorm:** Stabilize training across blocks
 - **Autoregressive Output Head:** Predicts next character based on context
 
-### 🏋️‍♂️ Training Details
+### Training Details
 
 This project was trained entirely on my **CPU**, using only the first **6 chapters of _Winnie-the-Pooh_**. The aim was not only to build a working GPT model from scratch but to **generate rich, stylistically consistent text** from a story that’s warm, whimsical, and character-driven.
 
@@ -100,7 +100,7 @@ This project was trained entirely on my **CPU**, using only the first **6 chapte
 📊 You can view the final **loss curve** and **training summary** here:  
 👉 [`training_outputs/`](https://github.com/Akhan521/GPT-From-Scratch/tree/main/training_outputs)
 
-### ✨ Results & Sample Outputs
+### Results & Sample Outputs
 
 After training for 60 epochs on just the **first six chapters of _Winnie-the-Pooh_**, my model learned to generate consistent and surprisingly coherent text, even on a CPU and limited dataset.
 
@@ -123,11 +123,11 @@ These examples demonstrate:
 - It handles **character dialogue** and **scene-setting** with surprising ability for such a small model.
 - Even **custom prompts** result in creative continuations that feel true to the world of the story.
 
-### 🚀 Try It Yourself
+### Try It Yourself
 
 There are **two ways** to play around with my trained GPT model:
 
-#### 🔗 1. [Try the Model on Google Colab](https://colab.research.google.com/drive/1pHiw6OKHFPuaUIHw2aJkLGNz1k-cHXLt?usp=sharing)
+#### 1. [Try the Model on Google Colab](https://colab.research.google.com/drive/1pHiw6OKHFPuaUIHw2aJkLGNz1k-cHXLt?usp=sharing)
 
 > _Recommended for non-technical users or anyone who wants to quickly test the model without setup._
 
@@ -135,11 +135,11 @@ There are **two ways** to play around with my trained GPT model:
 - Run everything from your browser
 - Modify prompts, generation length, and temperature
 
-#### 🛠️ 2. Run Locally 
+#### 2. Run Locally
 
-For more details, [click here](#-installation--setup).
+For more details, [click here](#installation--setup).
 
-### 🧱 Project Structure
+### Project Structure
 
 The project is cleanly organized to keep the codebase readable, extensible, and easy to navigate. Here's how I structure everything:
 
@@ -172,11 +172,11 @@ GPT-FROM-SCRATCH/
 └── train.py                         # Main script to train the model from scratch
 ```
 
-## 📦 Installation & Setup
+## Installation & Setup
 
 To get started with this project locally, follow the steps below.
 
-### 🔧 Requirements
+### Requirements
 
 This project was developed using **Python 3.12** and the following core libraries:
 
@@ -187,7 +187,7 @@ This project was developed using **Python 3.12** and the following core librarie
 
 > ✅ Although GPU support is available, no GPU is required.
 
-### 🛠️ Installation
+### Installation
 
 Clone the repository and install dependencies:
 
@@ -208,7 +208,7 @@ pip install -r requirements.txt
 
 ---
 
-### 🧪 Quick Test (Text Generation)
+### Quick Test (Text Generation)
 
 To test the trained model locally after installing:
 
@@ -218,11 +218,11 @@ python generate.py
 
 This will load the trained model from `weights/final_model.pt` and generate text using the stored vocabulary.
 
-## 🧠 Reflections & Future Work
+## Reflections & Future Work
 
 Building this GPT model from scratch was both a technical deep dive and a nostalgic journey. It pushed me to internalize the inner workings of self-attention, transformer blocks, and the training loop, not just at a conceptual level, but at the implementation level.
 
-### 💡 What I Learned
+### What I Learned
 
 - How to implement a **Decoder-Only Transformer** without relying on pre-built transformer libraries.
 - The importance of proper **tokenization**, training checkpoints, and text generation loops.
@@ -232,7 +232,7 @@ Building this GPT model from scratch was both a technical deep dive and a nostal
 - How to track training progress through visualizations and summaries + interpret model loss curves.
 
 
-### 🔮 What's Next?
+### What's Next?
 
 This project is just the beginning. Some next steps I'd love to explore:
 
